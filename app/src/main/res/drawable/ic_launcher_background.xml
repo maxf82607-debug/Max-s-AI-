@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#09090D"
+        android:pathData="M0,0h108v108H0z" />
+    <!-- Cyberspace grid background matching Shadow Arena theme -->
+    <path
+        android:pathData="M18,0v108 M36,0v108 M54,0v108 M72,0v108 M90,0v108"
+        android:strokeColor="#1A00E5FF"
+        android:strokeWidth="1" />
+    <path
+        android:pathData="M0,18h108 M0,36h108 M0,54h108 M0,72h108 M0,90h108"
+        android:strokeColor="#1AB026FF"
+        android:strokeWidth="1" />
+</vector>

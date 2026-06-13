@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Clashing Dual Katanas of Cyber Shadow Brawler icon -->
+    
+    <!-- Neon Sword 1 (Cyan light blade) -->
+    <path
+        android:pathData="M32,76 L76,32"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"/>
+    <!-- Guard -->
+    <path
+        android:pathData="M30,68 L39,77"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"/>
+    <!-- Grip -->
+    <path
+        android:pathData="M31,77 L23,85"
+        android:strokeColor="#141520"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M31,77 L23,85"
+        android:strokeColor="#FFEA00"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"/>
+
+    <!-- Neon Sword 2 (Purple fire blade) -->
+    <path
+        android:pathData="M32,32 L76,76"
+        android:strokeColor="#B026FF"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"/>
+    <!-- Guard -->
+    <path
+        android:pathData="M30,40 L39,31"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"/>
+    <!-- Grip -->
+    <path
+        android:pathData="M31,31 L23,23"
+        android:strokeColor="#141520"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M31,31 L23,23"
+        android:strokeColor="#FFFFEA00"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"/>
+
+    <!-- Heat spark at point of intersection -->
+    <path
+        android:pathData="M54,48 L54,60 M48,54 L60,54"
+        android:strokeColor="#FFFFEA00"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"/>
+</vector>

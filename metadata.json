@@ -1,0 +1,6 @@
+{
+  "name": "MAX FIGHTERS",
+  "description": "An intense retro-inspired 2D active action-combat shadow fighting game with weapon upgrades, multiple fighter classes, and a localized database battle chronicles center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
